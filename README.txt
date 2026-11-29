@@ -1,0 +1,2 @@
+GIFT GROVE
+Deploy the five app files at the root of an HTTPS static site. For GitHub Pages, create a public repository, upload the files, then Settings > Pages > Deploy from a branch > main / root. Open the published URL in Android Chrome, then menu > Install app or Add to Home screen. In the app open Settings > Restore backup and select the separately supplied private JSON. Do NOT upload that JSON to GitHub. Export backups periodically. Local storage is device/browser-specific and can be erased. Offline use requires a successful initial online load.
